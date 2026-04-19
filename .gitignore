@@ -1,0 +1,29 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tooling
+.portfolio-work/
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+**/.m2/
+
+# Node / Vite
+**/node_modules/
+**/dist/
+**/.vite/
+**/.npm-cache/
+
+# Test and logs
+*.log
+coverage/
+
+# Runtime data
+postgres_data/
